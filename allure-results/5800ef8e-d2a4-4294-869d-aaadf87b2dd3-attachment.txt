@@ -1,0 +1,8 @@
+Request Body:
+{
+  "userName": "swapan",
+  "password": "Cps@1234",
+  "forceLogin": false,
+  "slotId": null,
+  "RemoteUrl": "1"
+}

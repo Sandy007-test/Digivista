@@ -1,0 +1,5 @@
+username_input,password_input,outcome,message
+valid,valid,success,
+invalid,valid,failure,Invalid Username
+valid,invalid,failure,Invalid Password
+empty,empty,failure,Username and password are required

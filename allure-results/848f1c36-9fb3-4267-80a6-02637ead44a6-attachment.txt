@@ -1,0 +1,2 @@
+Response Body:
+{"Status":false,"RedirectUrl":"","Token":"","Message":"Invalid Password.You are left with 2 more attempt and your user access will be locked for 1day(s)","IsMultiLoginEnabled":true,"SlotId":null,"Username":null,"Password":null,"RemoteUrl":null,"LayoutPref":null,"LangId":null,"TenThemes":null,"TenLayout":null,"TenOrientation":null,"TenLangId":null,"FullName":null,"TokenDetail":null}
